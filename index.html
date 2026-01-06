@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Lincoln: Sector 05</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui">
+        <div id="location">LOCATION: LINCOLN, MA</div>
+        <div id="score">DISTANCE: 0m</div>
+        <div id="record">RECORD: 0m</div>
+        <div id="monster-ui">VELOCITY: 80u</div>
+    </div>
+
+    <div id="start-screen">
+        <h1 style="letter-spacing: 15px; color: #00ffff;">NEON GRID</h1>
+        <p>CLICK TO INITIALIZE DRIVE & AUDIO</p>
+    </div>
+
+    <div id="overlay">
+        <h1 style="color: #ff0055; text-shadow: 0 0 20px #ff0055;">SYSTEM FAILURE</h1>
+        <p id="final-score">SCORE: 0m</p>
+        <button id="restart-btn">REBOOT SYSTEM</button>
+    </div>
+
+    <canvas id="gameCanvas"></canvas>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/cannon.js/0.6.2/cannon.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
